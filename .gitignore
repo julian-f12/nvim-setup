@@ -1,0 +1,5 @@
+# julian-f12/nvim-setup
+coverage/
+*.log
+lazy-lock.json
+.DS_Store
